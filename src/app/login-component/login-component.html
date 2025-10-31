@@ -1,0 +1,10 @@
+<p>Login works!</p>
+<form (submit)="loginuser()">
+    <label for="email">Email:</label>
+    <input type="email" [(ngModel)]="luser.email" [ngModelOptions]="{standalone: true}" name="email"/>
+    <br/>
+    <label for="password">Password:</label>
+    <input type="password" [(ngModel)]="luser.password" [ngModelOptions]="{standalone: true}" name="password"/>
+    <br/>
+    <button type="submit">Submit</button>
+</form>

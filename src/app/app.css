@@ -1,0 +1,88 @@
+/* main.component.css */
+
+/* General Page Layout */
+:host {
+  display: block;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f6fa;
+  min-height: 100vh;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  margin-top: 20px;
+  color: #2c3e50;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* Navigation Bar */
+nav {
+  background-color: #007bff;
+  margin: 20px auto;
+  border-radius: 8px;
+  width: 80%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Nav List Layout */
+nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 0;
+  list-style: none;
+  margin: 0;
+}
+
+/* Nav Links */
+nav ul li {
+  margin: 0 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  transition: 0.3s;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+/* Hover & Active States */
+nav ul li a:hover {
+  background-color: #0056b3;
+}
+
+nav ul li a.active {
+  background-color: #0056b3;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Router Outlet Area */
+router-outlet {
+  display: block;
+  width: 80%;
+  margin: 30px auto;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+}

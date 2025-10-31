@@ -1,0 +1,16 @@
+<p>create-user-component works!</p>
+<form (submit)="adduser()">
+    <label for="username">UserName:</label>
+    <input type="text" [(ngModel)]="cuser.userName" [ngModelOptions]="{standalone: true}"/>
+    <br/>
+    <label for="email">Email:</label>
+    <input type="email" [(ngModel)]="cuser.email" [ngModelOptions]="{standalone: true}"/>
+    <br/>
+    <label for="password">Password:</label>
+    <input type="password" [(ngModel)]="cuser.password" [ngModelOptions]="{standalone: true}"/>
+    <br/>
+    <label for="role">Role:</label>
+    <input type="text" [(ngModel)]="cuser.role" [ngModelOptions]="{standalone: true}"/>
+    <br/>
+    <button type="submit">Submit</button>
+</form>
